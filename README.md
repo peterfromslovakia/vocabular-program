@@ -28,7 +28,7 @@ Desktop application for practicing English-Slovak vocabulary, built with Electro
 
 ## Installation
 
-Download the installer from the [project website](https://peterfromslovakia.github.io/vocabular-web/) or from the [Releases](https://github.com/peterfromslovakia/vocabular-program/releases) page.
+Download the latest installer (`.exe`) from the [Releases](https://github.com/peterfromslovakia/vocabular-program/releases/latest) page.
 
 ---
 
@@ -78,7 +78,7 @@ Desktopova aplikacia na precvicovanie anglicko-slovenskych slovicok, postavena n
 
 ## Instalacia
 
-Instalaktor je dostupny na [webstranke projektu](https://peterfromslovakia.github.io/vocabular-web/) alebo na stranke [Releases](https://github.com/peterfromslovakia/vocabular-program/releases).
+Najnovsiu verziu instalatora (`.exe`) najdes na stranke [Releases](https://github.com/peterfromslovakia/vocabular-program/releases/latest).
 
 ---
 
