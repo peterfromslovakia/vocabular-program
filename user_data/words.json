@@ -1,0 +1,594 @@
+[
+  {
+    "english": "Adam's apple",
+    "slovak": "Ohryzok"
+  },
+  {
+    "english": "address",
+    "slovak": "adresa"
+  },
+  {
+    "english": "Angry",
+    "slovak": "Nahnevaný"
+  },
+  {
+    "english": "Arm",
+    "slovak": "Ruka (od ramena)"
+  },
+  {
+    "english": "Aunt",
+    "slovak": "Teta"
+  },
+  {
+    "english": "Back",
+    "slovak": "Chrbát"
+  },
+  {
+    "english": "Bad",
+    "slovak": "Zlý"
+  },
+  {
+    "english": "Beautiful",
+    "slovak": "Krásny"
+  },
+  {
+    "english": "Belly button",
+    "slovak": "Pupok"
+  },
+  {
+    "english": "Big",
+    "slovak": "Veľký"
+  },
+  {
+    "english": "Big toe",
+    "slovak": "Palec na nohe"
+  },
+  {
+    "english": "Book",
+    "slovak": "Kniha"
+  },
+  {
+    "english": "Boy",
+    "slovak": "Chlapec"
+  },
+  {
+    "english": "Boyfriend",
+    "slovak": "Frajer"
+  },
+  {
+    "english": "Brother",
+    "slovak": "Brat"
+  },
+  {
+    "english": "Ceiling",
+    "slovak": "Strop"
+  },
+  {
+    "english": "Class",
+    "slovak": "Trieda"
+  },
+  {
+    "english": "Classroom",
+    "slovak": "Trieda (učebňa)"
+  },
+  {
+    "english": "Clever",
+    "slovak": "Múdry"
+  },
+  {
+    "english": "Coat stand",
+    "slovak": "Stojan na kabáty"
+  },
+  {
+    "english": "Cousin",
+    "slovak": "Bratranec, sesternica"
+  },
+  {
+    "english": "Daughter",
+    "slovak": "Dcéra"
+  },
+  {
+    "english": "Dictionary",
+    "slovak": "Slovník"
+  },
+  {
+    "english": "Door",
+    "slovak": "Dvere"
+  },
+  {
+    "english": "Ear",
+    "slovak": "Ucho"
+  },
+  {
+    "english": "eight",
+    "slovak": "8 osem"
+  },
+  {
+    "english": "eighteen",
+    "slovak": "18 osemnásť"
+  },
+  {
+    "english": "eighty",
+    "slovak": "80 osemdesiat"
+  },
+  {
+    "english": "eleven",
+    "slovak": "11 jedenásť"
+  },
+  {
+    "english": "Exercise book",
+    "slovak": "Poznámkový zošit"
+  },
+  {
+    "english": "Eye",
+    "slovak": "Oko"
+  },
+  {
+    "english": "Family",
+    "slovak": "Rodina"
+  },
+  {
+    "english": "Fast",
+    "slovak": "Rýchly"
+  },
+  {
+    "english": "Father",
+    "slovak": "Otec"
+  },
+  {
+    "english": "fifteen",
+    "slovak": "15 pätnásť"
+  },
+  {
+    "english": "fifty",
+    "slovak": "50 päťdesiat"
+  },
+  {
+    "english": "Finger",
+    "slovak": "Prst (na ruke)"
+  },
+  {
+    "english": "first name",
+    "slovak": "krstné meno"
+  },
+  {
+    "english": "five",
+    "slovak": "5 päť"
+  },
+  {
+    "english": "Floor",
+    "slovak": "Podlaha"
+  },
+  {
+    "english": "Foot",
+    "slovak": "Noha, chodidlo"
+  },
+  {
+    "english": "Forehead",
+    "slovak": "Čelo"
+  },
+  {
+    "english": "forty",
+    "slovak": "40 štyridsať"
+  },
+  {
+    "english": "four",
+    "slovak": "4 štyri"
+  },
+  {
+    "english": "fourteen",
+    "slovak": "14 štrnásť"
+  },
+  {
+    "english": "Friend",
+    "slovak": "Kamarát"
+  },
+  {
+    "english": "Girl",
+    "slovak": "Dievča"
+  },
+  {
+    "english": "Girlfriend",
+    "slovak": "Frajerka"
+  },
+  {
+    "english": "Good",
+    "slovak": "Dobrý"
+  },
+  {
+    "english": "Grandfather",
+    "slovak": "Starý otec"
+  },
+  {
+    "english": "Grandmother",
+    "slovak": "Stará mama"
+  },
+  {
+    "english": "Hair",
+    "slovak": "Vlasy"
+  },
+  {
+    "english": "Hand",
+    "slovak": "Ruka (s prstami)"
+  },
+  {
+    "english": "Handsome",
+    "slovak": "Pohľadný"
+  },
+  {
+    "english": "Happy",
+    "slovak": "Šťastný"
+  },
+  {
+    "english": "Head",
+    "slovak": "Hlava"
+  },
+  {
+    "english": "Husband",
+    "slovak": "Manžel"
+  },
+  {
+    "english": "Chair",
+    "slovak": "Stolička"
+  },
+  {
+    "english": "Child",
+    "slovak": "Dieťa"
+  },
+  {
+    "english": "Children",
+    "slovak": "Deti"
+  },
+  {
+    "english": "Is",
+    "slovak": "Je"
+  },
+  {
+    "english": "job",
+    "slovak": "práca, zamestnanie"
+  },
+  {
+    "english": "Leg",
+    "slovak": "Noha"
+  },
+  {
+    "english": "Light",
+    "slovak": "Svetlo"
+  },
+  {
+    "english": "maiden name",
+    "slovak": "za slobodna"
+  },
+  {
+    "english": "Man",
+    "slovak": "Muž"
+  },
+  {
+    "english": "Marker",
+    "slovak": "Fixa"
+  },
+  {
+    "english": "Men",
+    "slovak": "Muži"
+  },
+  {
+    "english": "middle name",
+    "slovak": "druhé (krstné) meno"
+  },
+  {
+    "english": "Mother",
+    "slovak": "Matka"
+  },
+  {
+    "english": "Mothers",
+    "slovak": "Matky"
+  },
+  {
+    "english": "Mouth",
+    "slovak": "Ústa"
+  },
+  {
+    "english": "My",
+    "slovak": "Môj"
+  },
+  {
+    "english": "Neck",
+    "slovak": "Krk"
+  },
+  {
+    "english": "Nice",
+    "slovak": "Milý"
+  },
+  {
+    "english": "nine",
+    "slovak": "9 deväť"
+  },
+  {
+    "english": "nineteen",
+    "slovak": "19 devätnásť"
+  },
+  {
+    "english": "ninety",
+    "slovak": "90 deväťdesiat"
+  },
+  {
+    "english": "Nose",
+    "slovak": "Nos"
+  },
+  {
+    "english": "Old",
+    "slovak": "Starý"
+  },
+  {
+    "english": "one",
+    "slovak": "1 jeden"
+  },
+  {
+    "english": "one hundred",
+    "slovak": "100 sto"
+  },
+  {
+    "english": "or",
+    "slovak": "alebo"
+  },
+  {
+    "english": "Parent",
+    "slovak": "Rodič"
+  },
+  {
+    "english": "Parents",
+    "slovak": "Rodičia"
+  },
+  {
+    "english": "Pen",
+    "slovak": "Pero"
+  },
+  {
+    "english": "Pencil",
+    "slovak": "Ceruzka"
+  },
+  {
+    "english": "phone number",
+    "slovak": "telefónne číslo"
+  },
+  {
+    "english": "Picture",
+    "slovak": "Obraz, obrázok"
+  },
+  {
+    "english": "Plant",
+    "slovak": "Rastlina"
+  },
+  {
+    "english": "Poor",
+    "slovak": "Chudobný"
+  },
+  {
+    "english": "Pretty",
+    "slovak": "Pekný"
+  },
+  {
+    "english": "Rich",
+    "slovak": "Bohatý"
+  },
+  {
+    "english": "Room",
+    "slovak": "Izba"
+  },
+  {
+    "english": "Sad",
+    "slovak": "Smutný"
+  },
+  {
+    "english": "seven",
+    "slovak": "7 sedem"
+  },
+  {
+    "english": "seventeen",
+    "slovak": "17 sedemnásť"
+  },
+  {
+    "english": "seventy",
+    "slovak": "70 sedemdesiat"
+  },
+  {
+    "english": "Short",
+    "slovak": "Nízky"
+  },
+  {
+    "english": "Shoulder",
+    "slovak": "Plece, rameno"
+  },
+  {
+    "english": "Sister",
+    "slovak": "Sestra"
+  },
+  {
+    "english": "six",
+    "slovak": "6 šesť"
+  },
+  {
+    "english": "sixteen",
+    "slovak": "16 šestnásť"
+  },
+  {
+    "english": "sixty",
+    "slovak": "60 šesťdesiat"
+  },
+  {
+    "english": "Slow",
+    "slovak": "Pomalý"
+  },
+  {
+    "english": "Small",
+    "slovak": "Malý"
+  },
+  {
+    "english": "Son",
+    "slovak": "Syn"
+  },
+  {
+    "english": "Stomach",
+    "slovak": "Žalúdok"
+  },
+  {
+    "english": "Strong",
+    "slovak": "Silný"
+  },
+  {
+    "english": "Student",
+    "slovak": "Študent"
+  },
+  {
+    "english": "Stupid",
+    "slovak": "Hlúpy"
+  },
+  {
+    "english": "surname",
+    "slovak": "priezvisko"
+  },
+  {
+    "english": "Table",
+    "slovak": "Stôl"
+  },
+  {
+    "english": "Tall",
+    "slovak": "Vysoký"
+  },
+  {
+    "english": "Teacher",
+    "slovak": "Učiteľ"
+  },
+  {
+    "english": "ten",
+    "slovak": "10 desať"
+  },
+  {
+    "english": "That",
+    "slovak": "Tamto/ten/tá"
+  },
+  {
+    "english": "thirteen",
+    "slovak": "13 trinásť"
+  },
+  {
+    "english": "thirty",
+    "slovak": "30 tridsať"
+  },
+  {
+    "english": "This",
+    "slovak": "Toto/táto/tento"
+  },
+  {
+    "english": "three",
+    "slovak": "3 tri"
+  },
+  {
+    "english": "too",
+    "slovak": "tiež, takisto"
+  },
+  {
+    "english": "twelve",
+    "slovak": "12 dvanásť"
+  },
+  {
+    "english": "twenty",
+    "slovak": "20 dvadsať"
+  },
+  {
+    "english": "twenty-eight",
+    "slovak": "28 dvadsaťosem"
+  },
+  {
+    "english": "twenty-five",
+    "slovak": "25 dvadsaťpäť"
+  },
+  {
+    "english": "twenty-four",
+    "slovak": "24 dvadsaťštyri"
+  },
+  {
+    "english": "twenty-nine",
+    "slovak": "29 dvadsaťdeväť"
+  },
+  {
+    "english": "twenty-one",
+    "slovak": "21 dvadsaťjeden"
+  },
+  {
+    "english": "twenty-seven",
+    "slovak": "27 dvadsaťsedem"
+  },
+  {
+    "english": "twenty-six",
+    "slovak": "26 dvadsaťšesť"
+  },
+  {
+    "english": "twenty-three",
+    "slovak": "23 dvadsaťtri"
+  },
+  {
+    "english": "twenty-two",
+    "slovak": "22 dvadsaťdva"
+  },
+  {
+    "english": "two",
+    "slovak": "2 dva"
+  },
+  {
+    "english": "Ugly",
+    "slovak": "Škaredý"
+  },
+  {
+    "english": "Uncle",
+    "slovak": "Ujo, strýko"
+  },
+  {
+    "english": "Wall",
+    "slovak": "Stena"
+  },
+  {
+    "english": "Weak",
+    "slovak": "Slabý"
+  },
+  {
+    "english": "What",
+    "slovak": "Čo"
+  },
+  {
+    "english": "Whiteboard",
+    "slovak": "Tabuľa (biela)"
+  },
+  {
+    "english": "Wife",
+    "slovak": "Manželka"
+  },
+  {
+    "english": "Window",
+    "slovak": "Okno"
+  },
+  {
+    "english": "Wives",
+    "slovak": "Manželky"
+  },
+  {
+    "english": "Woman",
+    "slovak": "Žena"
+  },
+  {
+    "english": "Women",
+    "slovak": "Ženy"
+  },
+  {
+    "english": "Young",
+    "slovak": "Mladý"
+  },
+  {
+    "english": "zero, O",
+    "slovak": "0 nula, O"
+  },
+  {
+    "english": "a",
+    "slovak": "a"
+  }
+]

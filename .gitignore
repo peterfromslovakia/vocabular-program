@@ -2,3 +2,5 @@ node_modules/
 dist/
 .DS_Store
 *.log
+user_data/*
+!user_data/words.json
