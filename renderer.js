@@ -35,7 +35,8 @@ document.addEventListener('DOMContentLoaded', async () => {
             const deleteBtn = document.createElement('span');
             deleteBtn.innerHTML = '&nbsp;<span style="color:red; font-weight:bold; cursor:pointer;">Vymazať</span>';
             deleteBtn.onclick = async () => {
-                words.splice(index, 1);
+                const wordIndex = words.indexOf(word);
+                if (wordIndex !== -1) words.splice(wordIndex, 1);
                 await window.api.writeWords(words);
                 refreshWordList();
                 updateWordCount();
