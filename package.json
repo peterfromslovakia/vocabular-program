@@ -22,7 +22,6 @@
       "renderer.js",
       "styles.css",
       "images/**/*",
-      "node_modules/**/*",
       "package.json"
     ],
     "extraResources": [
