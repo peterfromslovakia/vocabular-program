@@ -21,17 +21,8 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      - name: Check workspace
-        run: |
-          node --version
-          npx electron-builder --version
-          dir images
-          dir user_data
-
       - name: Build installer
         run: npx electron-builder --win --x64
-        env:
-          DEBUG: "electron-builder*"
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
