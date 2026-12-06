@@ -7,6 +7,4 @@ contextBridge.exposeInMainWorld('api', {
     // Zápis slovíčok do hlavného procesu
     writeWords: (words) => ipcRenderer.invoke('write-words', words),
 
-    // Debug logovanie
-    logMessage: (message) => ipcRenderer.send('log-message', message),
 });

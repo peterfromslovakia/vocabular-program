@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Aplikácia na precvičovanie slovíčok",
   "author": "Peter Obala",
+  "license": "MIT",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
