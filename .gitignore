@@ -4,3 +4,4 @@ dist/
 *.log
 user_data/*
 !user_data/words.json
+CLAUDE.md
